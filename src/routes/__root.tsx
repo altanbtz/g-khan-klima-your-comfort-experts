@@ -72,14 +72,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "Gökhan Klima — İzmir Klima, Kombi & Petek Temizliği" },
+      {
+        name: "description",
+        content:
+          "İzmir Karşıyaka merkezli Gökhan Klima — 20 yıllık tecrübeyle klima, kombi ve petek temizliği. ☎ 0554 544 77 24",
+      },
+      { name: "author", content: "Gökhan Klima" },
+      { name: "theme-color", content: "#0B2545" },
+      { property: "og:site_name", content: "Gökhan Klima" },
       { property: "og:type", content: "website" },
-      { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
     ],
     links: [
       {
