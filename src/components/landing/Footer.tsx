@@ -13,8 +13,8 @@ export function Footer() {
             <span className="font-display text-lg font-bold">{BUSINESS.name}</span>
           </div>
           <p className="mt-3 text-sm opacity-80 max-w-sm">
-            İzmir Karşıyaka merkezli, 20 yıllık tecrübeyle klima, kombi ve
-            petek temizliği hizmetleri.
+            İzmir Karşıyaka merkezli, profesyonel teknik ekip ile klima, kombi
+            ve petek temizliği hizmetleri.
           </p>
         </div>
         <div>

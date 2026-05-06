@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { Award, Clock, ShieldCheck, HandCoins, Wrench, ThumbsUp } from "lucide-react";
 
 const reasons = [
-  { icon: Award, title: "20 Yıllık Ustalık", desc: "Binlerce başarılı montaj, bakım ve onarım tecrübesi." },
+  { icon: Award, title: "Usta İşçilik", desc: "Binlerce başarılı montaj, bakım ve onarım tecrübesi." },
   { icon: Clock, title: "Dakik Servis", desc: "Söz verdiğimiz saatte kapınızdayız, işinizi aksatmıyoruz." },
   { icon: HandCoins, title: "Dürüst Fiyat", desc: "Şeffaf fiyatlandırma, gizli ücret yok." },
   { icon: ShieldCheck, title: "Garantili İşçilik", desc: "Her hizmetimizin arkasında dururuz." },
@@ -28,12 +28,12 @@ export function WhyUs() {
               Neden Gökhan Klima
             </span>
             <h2 className="mt-3 font-display text-3xl md:text-4xl font-bold text-brand">
-              İzmir'de 20 yıldır <span className="text-[var(--brand-warm)]">titiz</span> ve
+              İzmir'de <span className="text-[var(--brand-warm)]">kaliteli</span> ve
               <span className="text-brand-cool"> güvenilir</span> işçilik.
             </h2>
             <p className="mt-4 text-muted-foreground">
-              Tek kişilik küçük bir servis değil, iki on yıllık deneyimin
-              kazandırdığı disiplin. Her cihaza kendi cihazımız gibi bakarız.
+              Tek kişilik küçük bir servis değil, kurumsal disiplin ve
+              profesyonel yaklaşım. Her cihaza kendi cihazımız gibi bakarız.
             </p>
 
             <div className="mt-6 inline-flex items-center gap-3 rounded-2xl border border-brand-cool/30 bg-brand-cool/5 p-4">

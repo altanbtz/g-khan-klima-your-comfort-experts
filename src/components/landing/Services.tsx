@@ -35,7 +35,17 @@ const services = [
 
 export function Services() {
   return (
-    <section id="hizmetler" className="py-20 md:py-28">
+    <section
+      id="hizmetler"
+      className="relative py-20 md:py-28 bg-subtle overflow-hidden"
+    >
+      <div
+        className="absolute inset-0 -z-10 opacity-30"
+        style={{
+          background:
+            "radial-gradient(circle at 100% 100%, color-mix(in oklab, var(--brand-cool) 8%, transparent), transparent 50%), radial-gradient(circle at 0% 0%, color-mix(in oklab, var(--brand-cool) 5%, transparent), transparent 50%)",
+        }}
+      />
       <div className="mx-auto max-w-6xl px-4">
         <div className="mx-auto max-w-2xl text-center">
           <span className="text-xs font-bold uppercase tracking-widest text-brand-cool">
@@ -60,7 +70,7 @@ export function Services() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-80px" }}
                 transition={{ duration: 0.5, delay: i * 0.1 }}
-                className="group flex flex-col overflow-hidden rounded-2xl bg-card border border-border shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all"
+                className="group flex flex-col overflow-hidden rounded-2xl bg-card border border-border/80 shadow-md hover:shadow-2xl hover:-translate-y-1.5 transition-all"
               >
                 <div className="relative aspect-[4/3] overflow-hidden">
                   <img

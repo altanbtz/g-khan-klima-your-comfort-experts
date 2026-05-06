@@ -13,7 +13,7 @@ import { FloatingWhatsApp } from "@/components/landing/FloatingWhatsApp";
 const TITLE =
   "Gökhan Klima — İzmir Karşıyaka Klima, Kombi & Petek Temizliği | 20 Yıl Tecrübe";
 const DESCRIPTION =
-  "İzmir'de klima montajı, kombi bakımı ve petek temizliği. 20 yıllık usta Gökhan Klima — Karşıyaka, Bornova, Bayraklı, Buca, Gaziemir, Karabağlar. ☎ 0554 544 77 24";
+  "İzmir'de klima montajı, kombi bakımı ve petek temizliği. Profesyonel teknik ekip ile Gökhan Klima — Karşıyaka, Bornova, Bayraklı, Buca, Gaziemir, Karabağlar. ☎ 0554 544 77 24";
 
 const jsonLd = {
   "@context": "https://schema.org",

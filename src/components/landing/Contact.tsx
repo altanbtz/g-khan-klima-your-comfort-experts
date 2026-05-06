@@ -8,13 +8,13 @@ export function Contact() {
   )}&output=embed`;
 
   return (
-    <section id="iletisim" className="py-20 md:py-28 bg-card border-t border-border">
+    <section id="iletisim" className="py-20 md:py-28 bg-brand text-brand-foreground">
       <div className="mx-auto max-w-6xl px-4">
         <div className="mx-auto max-w-2xl text-center">
           <span className="text-xs font-bold uppercase tracking-widest text-brand-cool">
             İletişim
           </span>
-          <h2 className="mt-3 font-display text-3xl md:text-4xl font-bold text-brand">
+          <h2 className="mt-3 font-display text-3xl md:text-4xl font-bold text-white">
             Hemen ulaşın, kapınıza gelelim
           </h2>
         </div>
@@ -29,13 +29,13 @@ export function Contact() {
           >
             <a
               href={BUSINESS.phoneTel}
-              className="flex items-center gap-4 rounded-2xl bg-brand text-brand-foreground p-5 shadow-lg hover:brightness-110 transition"
+              className="flex items-center gap-4 rounded-2xl bg-white/5 border border-white/10 p-5 shadow-lg hover:bg-white/10 transition"
             >
               <div className="grid h-12 w-12 place-items-center rounded-xl bg-[var(--brand-warm)] text-[var(--brand-warm-foreground)]">
                 <Phone className="h-6 w-6" />
               </div>
               <div>
-                <div className="text-xs uppercase tracking-wider opacity-80">
+                <div className="text-xs uppercase tracking-wider opacity-70">
                   Telefon
                 </div>
                 <div className="font-display text-xl font-bold">
@@ -63,12 +63,12 @@ export function Contact() {
               </div>
             </a>
 
-            <div className="rounded-2xl border border-border bg-background p-5">
+            <div className="rounded-2xl border border-white/10 bg-white/5 p-5">
               <div className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 mt-0.5 text-brand-cool shrink-0" />
                 <div>
-                  <div className="font-semibold text-brand">Adres</div>
-                  <div className="mt-1 text-sm text-muted-foreground">
+                  <div className="font-semibold text-white">Adres</div>
+                  <div className="mt-1 text-sm text-white/70">
                     {BUSINESS.shortAddress}
                   </div>
                 </div>
@@ -76,8 +76,8 @@ export function Contact() {
               <div className="mt-4 flex items-start gap-3">
                 <Clock className="h-5 w-5 mt-0.5 text-brand-cool shrink-0" />
                 <div>
-                  <div className="font-semibold text-brand">Çalışma Saatleri</div>
-                  <div className="mt-1 text-sm text-muted-foreground">
+                  <div className="font-semibold text-white">Çalışma Saatleri</div>
+                  <div className="mt-1 text-sm text-white/70">
                     {BUSINESS.hours}
                   </div>
                 </div>
@@ -90,7 +90,7 @@ export function Contact() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true, margin: "-60px" }}
             transition={{ duration: 0.6 }}
-            className="overflow-hidden rounded-2xl border border-border shadow-lg min-h-[360px]"
+            className="overflow-hidden rounded-2xl border border-white/10 shadow-lg min-h-[360px]"
           >
             <iframe
               title="Gökhan Klima Konum"

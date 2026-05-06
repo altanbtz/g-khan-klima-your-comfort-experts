@@ -3,7 +3,17 @@ import { BUSINESS } from "@/lib/business";
 
 export function Areas() {
   return (
-    <section id="bolgeler" className="py-16 md:py-20 bg-card border-y border-border">
+    <section
+      id="bolgeler"
+      className="relative py-16 md:py-20 bg-subtle border-y border-border overflow-hidden"
+    >
+      <div
+        className="absolute inset-0 -z-10 opacity-20"
+        style={{
+          background:
+            "radial-gradient(circle at 50% 50%, color-mix(in oklab, var(--brand-cool) 10%, transparent), transparent 70%)",
+        }}
+      />
       <div className="mx-auto max-w-6xl px-4 text-center">
         <span className="text-xs font-bold uppercase tracking-widest text-brand-cool">
           Hizmet Bölgelerimiz

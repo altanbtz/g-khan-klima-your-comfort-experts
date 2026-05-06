@@ -36,8 +36,8 @@ export function Header() {
           </span>
           <span className="font-display text-lg font-bold text-brand leading-none">
             {BUSINESS.name}
-            <span className="block text-[10px] font-medium tracking-widest text-brand-cool uppercase">
-              İzmir · 20 Yıl Tecrübe
+            <span className="block text-[10px] font-medium tracking-widest text-[var(--brand-warm)] uppercase">
+              İzmir · Güvenilir Teknik Servis
             </span>
           </span>
         </a>

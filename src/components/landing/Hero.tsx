@@ -15,7 +15,7 @@ export function Hero() {
         className="absolute inset-0 -z-10"
         style={{
           background:
-            "radial-gradient(1200px 600px at 85% -10%, color-mix(in oklab, var(--brand-warm) 22%, transparent), transparent 60%), radial-gradient(900px 500px at -10% 20%, color-mix(in oklab, var(--brand-cool) 28%, transparent), transparent 60%), linear-gradient(180deg, var(--background), color-mix(in oklab, var(--brand) 6%, var(--background)))",
+            "radial-gradient(1200px 600px at 85% -10%, color-mix(in oklab, var(--brand-warm) 12%, transparent), transparent 60%), radial-gradient(900px 500px at -10% 20%, color-mix(in oklab, var(--brand-cool) 15%, transparent), transparent 60%), linear-gradient(180deg, var(--background), color-mix(in oklab, var(--brand-cool) 4%, var(--background)))",
         }}
       />
 
