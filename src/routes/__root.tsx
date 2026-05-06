@@ -82,6 +82,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { name: "theme-color", content: "#0B2545" },
       { property: "og:site_name", content: "Gökhan Klima" },
       { property: "og:type", content: "website" },
+      { property: "og:title", content: "Gökhan Klima — İzmir Klima, Kombi & Petek Temizliği" },
+      { name: "twitter:title", content: "Gökhan Klima — İzmir Klima, Kombi & Petek Temizliği" },
+      { name: "description", content: "Gökhan Klima: İzmir'de 20 yıllık tecrübeyle klima, kombi ve petek bakımı sunar." },
+      { property: "og:description", content: "Gökhan Klima: İzmir'de 20 yıllık tecrübeyle klima, kombi ve petek bakımı sunar." },
+      { name: "twitter:description", content: "Gökhan Klima: İzmir'de 20 yıllık tecrübeyle klima, kombi ve petek bakımı sunar." },
+      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/81bdad6d-85a6-47f9-a606-ca03aa7a1bb0/id-preview-a8d65ea9--9bd30615-2975-41c8-ad8d-8e937aaaeb21.lovable.app-1778090690428.png" },
+      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/81bdad6d-85a6-47f9-a606-ca03aa7a1bb0/id-preview-a8d65ea9--9bd30615-2975-41c8-ad8d-8e937aaaeb21.lovable.app-1778090690428.png" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
     links: [
       {
