@@ -8,7 +8,7 @@ import { Areas } from "@/components/landing/Areas";
 import { Testimonials } from "@/components/landing/Testimonials";
 import { Contact } from "@/components/landing/Contact";
 import { Footer } from "@/components/landing/Footer";
-import { FloatingWhatsApp } from "@/components/landing/FloatingWhatsApp";
+import { FloatingActions } from "@/components/landing/FloatingActions";
 import { MobileStickyActions } from "@/components/landing/MobileStickyActions";
 
 const TITLE =
@@ -85,7 +85,7 @@ function Index() {
         <Contact />
       </main>
       <Footer />
-      <FloatingWhatsApp />
+      <FloatingActions />
       <MobileStickyActions />
     </div>
   );
