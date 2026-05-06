@@ -9,6 +9,7 @@ import { Testimonials } from "@/components/landing/Testimonials";
 import { Contact } from "@/components/landing/Contact";
 import { Footer } from "@/components/landing/Footer";
 import { FloatingWhatsApp } from "@/components/landing/FloatingWhatsApp";
+import { MobileStickyActions } from "@/components/landing/MobileStickyActions";
 
 const TITLE =
   "Gökhan Klima — İzmir Karşıyaka Klima, Kombi & Petek Temizliği | 20 Yıl Tecrübe";
@@ -85,6 +86,7 @@ function Index() {
       </main>
       <Footer />
       <FloatingWhatsApp />
+      <MobileStickyActions />
     </div>
   );
 }
